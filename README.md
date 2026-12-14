@@ -1,4 +1,3 @@
-<!-- Profile README for yigitokero -->
 
 <div align="center">
 
@@ -62,4 +61,94 @@ Gradle Kotlin DSL
 
 Okul gününü gerçek zamanlı takip etmeyi sağlayan çevrimdışı Android uygulaması.
 
-Canlı ders ve teneff
+Canlı ders ve teneffüs sayacı
+Haftalık ders programı
+Bildirim sistemi
+JSON yedekleme
+
+Teknoloji: Kotlin
+
+Projeyi incele →
+
+</td>
+<td width="50%" valign="top">
+
+🏠 EvTakip
+
+Ev cihazlarının bakım, garanti ve servis süreçlerini yönetmek için geliştirilen Android uygulaması.
+
+Garanti takibi
+Bakım planlaması
+Servis geçmişi
+Yerel veri saklama
+
+Teknoloji: Kotlin, Jetpack Compose, Room
+
+Projeyi incele →
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+🎯 DersTakip
+
+Günlük çalışma düzenini kolaylaştırmak için geliştirilen görev öneri uygulaması.
+
+Akıllı görev önerileri
+Günlük çalışma planı
+Haftalık ilerleme takibi
+Hatırlatmalar
+
+Teknoloji: Kotlin, Jetpack Compose, MVVM
+
+Projeyi incele →
+
+</td>
+<td width="50%" valign="top">
+
+💡 Yeni Projeler
+
+Yeni fikirler üzerinde çalışmaya ve farklı çözümler geliştirmeye devam ediyorum.
+
+</td>
+</tr>
+</table>
+
+📊 GitHub İstatistikleri
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yigitokero&show_icons=true&theme=tokyonight&hide_border=true&locale=tr&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yigitokero&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=yigitokero&theme=tokyonight&hide_border=true&locale=tr" />
+
+</div>
+
+📈 Katkı Grafiği
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=yigitokero&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+📬 İletişim
+
+<div align="center">
+
+Projeler, iş birlikleri ve yazılım geliştirme üzerine iletişime geçebilirsin.
+
+![Portfolio](https://img.shields.io/badge/Website-yigitokero.pages.dev-243B55?style=for-the-badge&logo=googlechrome&logoColor=white) ![Instagram](https://img.shields.io/badge/Instagram-İletişime_Geç-E4405F?style=for-the-badge&logo=instagram&logoColor=white) ![Email](https://img.shields.io/badge/Email-yigitokero@hotmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:141E30&height=100&section=footer" width="100%" />
+
+Kod yaz, üret, geliştir.
+
+</div>
