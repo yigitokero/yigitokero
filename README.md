@@ -69,6 +69,9 @@ Android uygulamalar, web arayüzleri ve kullanıcı odaklı dijital çözümler 
 
 <div align="center">
 
+<br />
+
+
 💙 Geliştirmeye, öğrenmeye ve üretmeye devam ediyorum.
 
 Profilimi ziyaret ettiğin için teşekkürler!
