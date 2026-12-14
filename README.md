@@ -1,154 +1,73 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=Yi%C4%9Fit%20Kerem%20Sezgin&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Yaz%C4%B1l%C4%B1m%20Geli%C5%9Ftirici&descAlignY=58&descSize=18" width="100%" />
+Yiğit Kerem Sezgin
+Yazılım Geliştirici
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Modern+uygulamalar+geli%C5%9Ftiriyorum.;Fikirleri+%C3%A7al%C4%B1%C5%9Fan+%C3%BCr%C3%BCnlere+d%C3%B6n%C3%BC%C5%9Ft%C3%BCr%C3%BCyorum.;Her+zaman+%C3%B6%C4%9Freniyor%2C+her+zaman+%C3%BCretiyorum." alt="Animasyonlu tanıtım yazısı" />
-
-<br/>
-
-![Portfolio](https://img.shields.io/badge/Portfolio-Visit-243B55?style=for-the-badge&logo=googlechrome&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-yigitokero-181717?style=for-the-badge&logo=github) ![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Yeni+fikirler%2C+yeni+projeler.;Kod+yazarak+%C3%B6%C4%9Freniyorum.;Her+g%C3%BCn+daha+iyisini+hedefliyorum." />
 
 </div>
 
-👨‍💻 Hakkımda
+Hakkımda
 
-Merhaba, ben Yiğit Kerem Sezgin.
+Merhaba! Ben Yiğit Kerem.
 
-Yazılım geliştirme alanında kendimi geliştiren, modern ve kullanıcı odaklı uygulamalar üretmeye odaklanan bir geliştiriciyim.
+Yazılım geliştirmeyle ilgilenen, yeni teknolojiler öğrenmeyi ve öğrendiklerimi gerçek projelere dönüştürmeyi seven bir geliştiriciyim.
 
-Geliştirme sürecinde yalnızca çalışan çözümler üretmeyi değil; aynı zamanda sürdürülebilir, anlaşılır ve verimli yazılımlar geliştirmeyi önemsiyorum.
+Özellikle Android uygulama geliştirme ve kullanıcı deneyimi üzerine yoğunlaşıyorum. Geliştirdiğim projelerde sade tasarıma, işlevselliğe ve sürdürülebilir kod yapısına önem veriyorum.
 
-Özellikle Android uygulama geliştirme, çevrimdışı çalışan sistemler ve günlük yaşamı kolaylaştıran dijital çözümler üzerine çalışıyorum.
+Benim için yazılım geliştirmek yalnızca kod yazmak değil, günlük hayattaki problemlere yaratıcı çözümler üretmek anlamına geliyor.
 
-📱 Android uygulama geliştirme
-⚙️ Kullanıcı odaklı yazılım çözümleri
-🧩 Temiz kod ve sürdürülebilir mimari
-💡 Yeni teknolojileri araştırma ve uygulama
-🚀 Fikirleri gerçek projelere dönüştürme
-🛠️ Teknolojiler ve Araçlar
+İlgi Alanlarım
+Android uygulama geliştirme
+Kotlin ve modern Android teknolojileri
+Mobil uygulama mimarileri
+Kullanıcı deneyimi ve arayüz tasarımı
+Yeni teknolojiler ve yazılım mimarileri
+Teknolojiler
 
 <div align="center">
 
-Android Development
-
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio" />
-
-Tools & Environment
-
-<img src="https://skillicons.dev/icons?i=git,github,gradle,idea" />
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,java,python,html,css,js,git,github" />
 
 </div>
 
-Kullandığım teknolojiler:
+Öne Çıkan Projeler
+DersSayaç
 
-Kotlin
-Jetpack Compose
-Material 3
-Room Database
-DataStore
-WorkManager
-Kotlin Coroutines & Flow
-MVVM Architecture
-Gradle Kotlin DSL
-🚀 Öne Çıkan Projeler
+Ders programını ve ders sürelerini takip etmeyi kolaylaştıran çevrimdışı Android uygulaması.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+GitHub deposunu incele
 
-📚 DersSayaç
+EvTakip
 
-Okul gününü gerçek zamanlı takip etmeyi sağlayan çevrimdışı Android uygulaması.
+Ev cihazlarının garanti, bakım ve servis süreçlerini tek bir yerden yönetmeye yardımcı olan Android uygulaması.
 
-Canlı ders ve teneffüs sayacı
-Haftalık ders programı
-Bildirim sistemi
-JSON yedekleme
+GitHub deposunu incele
 
-Teknoloji: Kotlin
+DersTakip
 
-Projeyi incele →
+Öğrencilerin çalışma düzenlerini oluşturmalarına ve günlük görevlerini takip etmelerine yardımcı olan uygulama.
 
-</td>
-<td width="50%" valign="top">
+GitHub deposunu incele
 
-🏠 EvTakip
-
-Ev cihazlarının bakım, garanti ve servis süreçlerini yönetmek için geliştirilen Android uygulaması.
-
-Garanti takibi
-Bakım planlaması
-Servis geçmişi
-Yerel veri saklama
-
-Teknoloji: Kotlin, Jetpack Compose, Room
-
-Projeyi incele →
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-🎯 DersTakip
-
-Günlük çalışma düzenini kolaylaştırmak için geliştirilen görev öneri uygulaması.
-
-Akıllı görev önerileri
-Günlük çalışma planı
-Haftalık ilerleme takibi
-Hatırlatmalar
-
-Teknoloji: Kotlin, Jetpack Compose, MVVM
-
-Projeyi incele →
-
-</td>
-<td width="50%" valign="top">
-
-💡 Yeni Projeler
-
-Yeni fikirler üzerinde çalışmaya ve farklı çözümler geliştirmeye devam ediyorum.
-
-</td>
-</tr>
-</table>
-
-📊 GitHub İstatistikleri
+GitHub İstatistikleri
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yigitokero&show_icons=true&theme=tokyonight&hide_border=true&locale=tr&include_all_commits=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=yigitokero&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yigitokero&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yigitokero&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
 
-<br/>
+<br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=yigitokero&theme=tokyonight&hide_border=true&locale=tr" />
+<img src="https://streak-stats.demolab.com?user=yigitokero&theme=tokyonight&hide_border=true" width="70%" />
 
 </div>
 
-📈 Katkı Grafiği
-
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yigitokero&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+Geliştirmeye, öğrenmeye ve üretmeye devam ediyorum.
 
-</div>
-
-📬 İletişim
-
-<div align="center">
-
-Projeler, iş birlikleri ve yazılım geliştirme üzerine iletişime geçebilirsin.
-
-![Portfolio](https://img.shields.io/badge/Website-yigitokero.pages.dev-243B55?style=for-the-badge&logo=googlechrome&logoColor=white) ![Instagram](https://img.shields.io/badge/Instagram-İletişime_Geç-E4405F?style=for-the-badge&logo=instagram&logoColor=white) ![Email](https://img.shields.io/badge/Email-yigitokero@hotmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:243B55,100:141E30&height=100&section=footer" width="100%" />
-
-Kod yaz, üret, geliştir.
+GitHub · Portfolio
 
 </div>
