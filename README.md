@@ -7,8 +7,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-yigitokero-181717?style=for-the-badge&logo=github)](https://github.com/yigitokero)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://yigitokero.pages.dev)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Mobil+ve+web+projeleri+geliştiriyorum.;Kod+ile+günlük+problemleri+çözüyorum.;Yeni+teknolojiler+öğreniyor+ve+üretiyorum." />
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Mobil+ve+web+projeleri+geli%C5%9Ftiriyorum.;Kod+ile+g%C3%BCnl%C3%BCk+problemleri+%C3%A7%C3%B6z%C3%BCyorum.;Yeni+teknolojiler+%C3%B6%C4%9Freniyor+ve+%C3%BCretiyorum." />
 </div>
 
 ## Hakkımda
