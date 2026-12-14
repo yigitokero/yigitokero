@@ -5,7 +5,7 @@
 ### Android & Web Developer
 
 [![GitHub](https://img.shields.io/badge/GitHub-yigitokero-181717?style=for-the-badge&logo=github)](https://github.com/yigitokero)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/yigitokero/portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://yigitokero.pages.dev)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Mobil+ve+web+projeleri+geliştiriyorum.;Kod+ile+günlük+problemleri+çözüyorum.;Yeni+teknolojiler+öğreniyor+ve+üretiyorum." />
 
