@@ -1,5 +1,3 @@
-Yiğit Kerem Sezgin
-
 <p align="center">
   <strong>Software Developer · Web Development · AI & Automation</strong>
   <br>
